@@ -39,7 +39,7 @@ jobs:
         run: python3 -u tests/plan_visual_test.py
       - name: Full Plan preview files
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: full-plan-previews
           path: build/plan-*.png
@@ -55,7 +55,7 @@ jobs:
 
       - name: Forecast evidence layout snapshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: forecast-evidence-layout
           path: build/evidence-*.png
