@@ -1,0 +1,13 @@
+{
+ "ran": "2026-11-29T13:44:33Z",
+ "adopted": false,
+ "rows": 10075,
+ "pairs": 89822,
+ "dataEnd": 1795928580000.0,
+ "planets": 133,
+ "current": {
+  "trained": "2026-11-22",
+  "dataEnd": 1795324020000.0
+ },
+ "reason": "not enough new data: 7.0 days since the model in use (needs 7)"
+}
