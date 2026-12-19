@@ -1,0 +1,64 @@
+{
+ "ran": "2026-12-13T19:28:14Z",
+ "adopted": true,
+ "rows": 9453,
+ "pairs": 84489,
+ "dataEnd": 1797159780000.0,
+ "planets": 134,
+ "current": {
+  "trained": "2026-11-22",
+  "dataEnd": 1795324020000.0
+ },
+ "holdout": {
+  "from": 1791975780000.0,
+  "to": 1797159780000.0,
+  "pairs": 3552,
+  "config": {
+   "max_depth": 4,
+   "learning_rate": 0.08,
+   "max_iter": 100,
+   "min_samples_leaf": 100
+  },
+  "cvLogloss": 0.2549,
+  "new": {
+   "all": 0.0617,
+   "24": 0.0287,
+   "48": 0.079,
+   "72": 0.1071,
+   "right": 0.9192
+  },
+  "engine": {
+   "all": 0.0799,
+   "24": 0.031,
+   "48": 0.104,
+   "72": 0.1493,
+   "right": 0.8992
+  },
+  "fresh": {
+   "pairs": 1536,
+   "new": {
+    "all": 0.0337,
+    "24": 0.0242,
+    "48": 0.0368,
+    "72": 0.0661,
+    "right": 0.9629
+   },
+   "current": {
+    "all": 0.029,
+    "24": 0.0195,
+    "48": 0.0324,
+    "72": 0.0566,
+    "right": 0.9674
+   }
+  }
+ },
+ "config": {
+  "max_depth": 3,
+  "learning_rate": 0.05,
+  "max_iter": 200,
+  "min_samples_leaf": 120
+ },
+ "trees": 200,
+ "bytes": 75234,
+ "reason": "new model: 200 trees, depth 3, from 9453 cases up to 2026-12-13"
+}
