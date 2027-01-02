@@ -1,0 +1,52 @@
+{
+ "ran": "2026-12-27T11:25:22Z",
+ "adopted": false,
+ "rows": 9444,
+ "pairs": 84728,
+ "dataEnd": 1798337280000.0,
+ "planets": 133,
+ "current": {
+  "trained": "2026-12-13",
+  "dataEnd": 1797159780000.0
+ },
+ "holdout": {
+  "from": 1793153280000.0,
+  "to": 1798337280000.0,
+  "pairs": 2972,
+  "config": {
+   "max_depth": 4,
+   "learning_rate": 0.08,
+   "max_iter": 100,
+   "min_samples_leaf": 100
+  },
+  "cvLogloss": 0.2546,
+  "new": {
+   "all": 0.064,
+   "24": 0.0307,
+   "48": 0.0855,
+   "72": 0.1007,
+   "right": 0.9209
+  },
+  "engine": {
+   "all": 0.0815,
+   "24": 0.0357,
+   "48": 0.1111,
+   "72": 0.139,
+   "right": 0.9034
+  },
+  "fresh": {
+   "pairs": 533,
+   "new": {
+    "all": 0.0334,
+    "24": 0.0262,
+    "right": 0.9662
+   },
+   "current": {
+    "all": 0.0283,
+    "24": 0.0236,
+    "right": 0.9681
+   }
+  }
+ },
+ "reason": "the new model is worse than the one in use on days neither has seen: kept the model in use"
+}
